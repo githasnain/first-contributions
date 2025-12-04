@@ -147,6 +147,7 @@ scandi
 - [Muhammad Huzaifa Atiq](https://github.com/Huzaifa-Atiq)
 - [LiBei1123](https://github.com/LiBei1123)
 - [Gabriel S](https://github.com/gabriel-silveirinha)
+- [Hasnain Haider](https://github.com/your-username)
 - [Konstantinos Pavlides](https://github.com/KonstantinosP01)
 - [UltraInstinct21] (https://github.com/UltraInstinct21)
 - Shreya Mane (GitHub: shreyamane1526)
